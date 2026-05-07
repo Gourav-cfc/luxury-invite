@@ -162,8 +162,8 @@ export default function HeroReveal({ onVideoComplete }: HeroRevealProps) {
             <div ref={dataRef} className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 md:px-12 pt-8 md:pt-20">
               
               {/* Names */}
-              <div className="mb-6 mt-12 text-[#4A3721]">
-                <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl tracking-tight leading-none">Mahendra</h1>
+              <div className="mb-2 mt-28 text-[#4A3721]">
+                <h1 className="font-serif text-5xl sm:text-5xl md:text-7xl tracking-tight leading-none">Mahendra</h1>
                 <span className="font-serif text-xl md:text-2xl italic opacity-70 block my-3">&</span>
                 <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl tracking-tight leading-none">Snehal</h1>
               </div>
