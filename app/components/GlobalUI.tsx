@@ -11,9 +11,7 @@ export default function GlobalUI() {
       
       {/* Scroll Down Indicator */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center opacity-70">
-        <span className="font-sans text-[10px] tracking-[0.2em] uppercase text-ink-light mb-2">
-          Scroll to RSVP
-        </span>
+        
         <div className="w-[1px] h-8 bg-ink-light/50 animate-pulse" />
       </div>
 

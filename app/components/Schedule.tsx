@@ -4,7 +4,7 @@ export default function Schedule() {
   const events = [
     {
       id: 1,
-      title: "Baan & Devkarya",
+      title: "Baan",
       date: "Thursday, 7 May 2026",
       time: "", // Time not specified
     },
@@ -23,7 +23,7 @@ export default function Schedule() {
     
     {
       id: 4,
-      title: "Main Wedding & Phere",
+      title: "Main Wedding",
       date: "Sunday, 10 May 2026",
       time: "6:30 PM (Goraj Muhurat)",
       highlight: true, // We will style the main wedding to stand out slightly

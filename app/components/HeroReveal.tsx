@@ -149,6 +149,7 @@ export default function HeroReveal({ onVideoComplete }: HeroRevealProps) {
         
         <div className="flex flex-col w-full">
           
+          {/* Section 1: Couple Hero */}
           <div className="relative h-[100dvh] w-full shrink-0 overflow-hidden">
             <Image 
               src="/images/first-image.png" 
@@ -157,18 +158,26 @@ export default function HeroReveal({ onVideoComplete }: HeroRevealProps) {
               className="object-cover" 
               alt="Archway" 
             />
-            <div ref={dataRef} className="absolute inset-0 flex flex-col items-center justify-center text-center px-12 pt-20">
-              <div className="mb-4 mt-8 text-[#4A3721]">
-                <h1 className="font-serif text-5xl md:text-7xl tracking-tight">Mahendra</h1>
-                <span className="font-serif text-2xl italic opacity-60 block my-2">&</span>
-                <h1 className="font-serif text-5xl md:text-7xl tracking-tight">Snehal</h1>
+            {/* UPDATED TEXT PLACEMENT AND STYLING FOR MOBILE */}
+            <div ref={dataRef} className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 md:px-12 pt-8 md:pt-20">
+              
+              {/* Names */}
+              <div className="mb-6 mt-12 text-[#4A3721]">
+                <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl tracking-tight leading-none">Mahendra</h1>
+                <span className="font-serif text-xl md:text-2xl italic opacity-70 block my-3">&</span>
+                <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl tracking-tight leading-none">Snehal</h1>
               </div>
-              <span className="font-sans text-[10px] tracking-[0.5em] uppercase text-[#634E34] font-bold bg-white/20 px-6 py-2 border border-[#4A3721]/5 mb-8">
+              
+              {/* Pill-shaped Badge (Replaced the harsh background stripe) */}
+              <div className="font-sans text-[8px] md:text-[10px] tracking-[0.3em] md:tracking-[0.5em] uppercase text-[#634E34] font-bold bg-[#fdfbf7]/60 backdrop-blur-md rounded-full px-6 py-2.5 border border-[#4A3721]/15 mb-8 shadow-sm">
                 WE ARE GETTING MARRIED
-              </span>
-              <div className="w-full max-w-[240px] border-y border-[#4A3721]/20 py-4 text-[#4A3721]">
-                <p className="font-sans text-lg tracking-[0.3em] font-medium">MAY 10 - 2026</p>
               </div>
+              
+              {/* Date Box */}
+              <div className="w-full max-w-[180px] md:max-w-[240px] border-y border-[#4A3721]/30 py-3 md:py-4 text-[#4A3721]">
+                <p className="font-sans text-xs md:text-lg tracking-[0.3em] font-bold">MAY 10 - 2026</p>
+              </div>
+
             </div>
           </div>
 
